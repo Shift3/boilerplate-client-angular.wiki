@@ -18,9 +18,7 @@ Formerly Angular In Depth. Covers RxJS, NgRX and Angular in depth - has articles
 A Google Developer Expert who writes detailed articles explaining Angular functionality and convention. His writing and explanation style differ sufficiently from the official documentation that it is a good supplemental resource.
 - [Strong Brew](https://blog.strongbrew.io/)
 Technical high level articles for Angular, RxJS, and coding practices.
-
-
-    
+  
 ### Essential articles
 
 - [Angular Dependency Injection Infographic](https://christiankohler.net/angular-dependency-injection-infographic)
@@ -44,6 +42,9 @@ Explanation of the project organization that we use.
 
 ### Performance
 
+- [10 Tricks to Optimize Your Angular App - Bits and Pieces](https://blog.bitsrc.io/10-tricks-to-optimize-your-angular-app-44208f616bf0)
+- [Angular - Lazy-loading feature modules](https://angular.io/guide/lazy-loading-ngmodules)
+Lazy loading splits the app into chunks that are only loaded on demand. This both reduces bundle size, and helps separate discrete features (e.g. the admin dashboard from the user dashboard).
 - [Reduce Change Detection Cycles with Event Coalescing in Angular](https://netbasal.com/reduce-change-detection-cycles-with-event-coalescing-in-angular-c4037199859f)
 - [Angular OnPush Change Detection and Component Design - Avoid Common Pitfalls](https://blog.angular-university.io/onpush-change-detection-how-it-works/)
 - [Everything you need to know about change detection in Angular](https://blog.angularindepth.com/everything-you-need-to-know-about-change-detection-in-angular-8006c51d206f)
