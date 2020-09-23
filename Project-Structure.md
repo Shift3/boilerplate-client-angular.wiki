@@ -13,6 +13,8 @@ The Angular boilerplate uses an application structure that scales well for large
     - [Shared](#shared)
     - [Models](#models)
     - [Utils](#utils)
+      - [Test](#test)
+      - [Validation](#validation)
       - [Logger](#logger)
       - [Constants](#constants)
 
