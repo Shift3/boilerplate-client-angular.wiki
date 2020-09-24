@@ -14,9 +14,13 @@ In GitHub, wikis are NOT part of project repositories. They have their own repos
 
 Here is a list of features built into the Angular boilerplate.
 
+[Return to top](#top)
+
 ## Boilerplate Project Structure
 
 [Here](https://github.com/Shift3/boilerplate-client-angular/wiki/Project-Structure) is an explanation of the project structure.
+
+[Return to top](#top)
 
 ## Development Loop
 
@@ -60,6 +64,8 @@ The order here is a guide, but each developer has their own process.
   - They should ideally be presentation components (i.e. they are given their data and don't know the implementation details of how it got there).
   - They are not usually routed components (i.e. they are bound to another component's template through a selector: `<app-foo></app-foo>`).
 
+[Return to top](#top)
+
 ### General Considerations
 
 - Services
@@ -83,10 +89,16 @@ The order here is a guide, but each developer has their own process.
       - Output list values to list/table.
       - Consider using an existing table component or making one that receives the list data from the parent list view. This way, the parent list view is in charge of retrieving the data, and the table component can know the particulars of how to be a table.
 
+[Return to top](#top)
+
 ## Angular Implementation
 
 [Here](https://github.com/Shift3/boilerplate-client-angular/wiki/Angular-Implementation) is a (detailed!) explanation of how Angular has been implemented in the boilerplate.
 
+[Return to top](#top)
+
 ## Resources
 
 [Here](https://github.com/Shift3/boilerplate-client-angular/wiki/Resources) is a curated list of Angular resources.
+
+[Return to top](#top)
