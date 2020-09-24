@@ -12,7 +12,7 @@ In GitHub, wikis are NOT part of project repositories. They have their own repos
 
 ## Boilerplate Features
 
-Here is a list of features built into the Angular boilerplate.
+[Here](https://github.com/Shift3/boilerplate-client-angular/wiki/Boilerplate-Features) is a list of features built into the Angular boilerplate.
 
 [Return to top](#top)
 
