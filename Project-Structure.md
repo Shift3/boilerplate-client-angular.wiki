@@ -52,7 +52,7 @@ Most logic and reusable code will live in one of these two locations.
 
 ### Core
 
-`core` has a `CoreModule`. It is designed to be a singleton, and registered only once. There is a a guard to ensure that is not registered more than once.
+`core` has a `CoreModule`. It is designed to be a singleton, and registered only once. There is a guard to ensure that is not registered more than once.
 
 `CoreModule` is the home for all singletons, like services, guards, and resolvers (any of the tools that can take the `@Injectable` decorator). These are tools that should be registered only once in the app, even if they are injected multiple times.
 
