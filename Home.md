@@ -1,3 +1,23 @@
+# Angular Boilerplate Documentation
+
+In GitHub, wikis are NOT part of project repositories. They have their own repositories. Anyone cloning the boilerplate repository will NOT get the wiki. This is the wiki repository clone link: <https://github.com/Shift3/boilerplate-client-angular.wiki.git>
+
+- [Angular Boilerplate Documentation](#angular-boilerplate-documentation)
+  - [Boilerplate Features](#boilerplate-features)
+  - [Boilerplate Project Structure](#boilerplate-project-structure)
+  - [Development Loop](#development-loop)
+    - [General Considerations](#general-considerations)
+  - [Angular Implementation](#angular-implementation)
+  - [Resources](#resources)
+
+## Boilerplate Features
+
+Here is a list of features built into the Angular boilerplate.
+
+## Boilerplate Project Structure
+
+[Here](https://github.com/Shift3/boilerplate-client-angular/wiki/Project-Structure) is an explanation of the project structure.
+
 ## Development Loop
 
 Here is a recommended development process for a common CRUD use case (let's say we need to add the classic, a Todo feature). For the sake of this example, we are making a new feature module, a routing module to go with it, and list and detail components that are split into the container/presenter pattern. The detail view gets its values through resolvers. Below are steps to do that, along with common considerations that are good to think about.
@@ -63,4 +83,10 @@ The order here is a guide, but each developer has their own process.
       - Output list values to list/table.
       - Consider using an existing table component or making one that receives the list data from the parent list view. This way, the parent list view is in charge of retrieving the data, and the table component can know the particulars of how to be a table.
 
-Please find a [list of Angular resources](https://github.com/Shift3/boilerplate-client-angular/wiki/Resources) here.
+## Angular Implementation
+
+[Here](https://github.com/Shift3/boilerplate-client-angular/wiki/Angular-Implementation) is a (detailed!) explanation of how Angular has been implemented in the boilerplate.
+
+## Resources
+
+[Here](https://github.com/Shift3/boilerplate-client-angular/wiki/Resources) is a curated list of Angular resources.
