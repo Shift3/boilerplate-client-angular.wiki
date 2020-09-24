@@ -215,3 +215,5 @@ Components are the primary place to consume data streams in Angular. The boilerp
   - It IS necessary to unsubscribe from state observables, reactive form observables, and any observables created manually in the component (which is not a good place to do this)!
   - The boilerplate follows the pattern of adding subscription instances to an array, and looping through that array and unsubscribing in the `OnDestroy` lifecycle hook. (There is another pattern that uses the `takeUntil` operator, but using `takeUntil` causes the side effect of making the stream as complete).
   - If in doubt, manually unsubscribing is not expensive, while forgetting to do so when needed can cause weird bugs.
+
+[Return to top](#top)
