@@ -51,7 +51,7 @@ The boilerplate is strongly typed throughout. It takes advantage of typing and c
 
 ## Fast
 
-The boilerplate was built with performance in mind. It uses lazy loading, `OnPush` change detection, `trackBy` in dynamic `*ngFor` instances, `ng-container` to reduce hidden elements in the DOM, and more. This is very helpful for the overall user experience, but also with slower devices, and older browsers.
+The boilerplate was built with [performance](https://github.com/Shift3/boilerplate-client-angular/wiki/Misc-Boilerplate-Documentation#performance-in-angular) in mind. It uses lazy loading, `OnPush` change detection, `trackBy` in dynamic `*ngFor` instances, `ng-container` to reduce hidden elements in the DOM, and more. This is very helpful for the overall user experience, but also with slower devices, and older browsers.
 
 ## Scalable
 
@@ -59,7 +59,7 @@ The [application structure](https://github.com/Shift3/boilerplate-client-angular
 
 ## Accessible
 
-The boilerplate was built with accessibility as a priority. It supports keyboard navigation, and focus management. It uses semantic HTML and alt/ARIA text for screen readers. The built-in dynamic form helps provide naming and labelling to form fields as well.
+The boilerplate was built with [accessibility](https://github.com/Shift3/boilerplate-client-angular/wiki/Misc-Boilerplate-Documentation#accessibility-in-angular) as a priority. It supports keyboard navigation, and focus management. It uses semantic HTML and alt/ARIA text for screen readers. The built-in dynamic form helps provide naming and labelling to form fields as well.
 
 ## Webpack aliases
 
