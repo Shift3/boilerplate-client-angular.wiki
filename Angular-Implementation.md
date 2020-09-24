@@ -106,7 +106,7 @@ Routing can have fallback values. The wildcard fallback value `**`, is associate
 
 ### Router Outlet
 
-While Angular can juggle multiple router adjacent outlets, the boilerplate follows the pattern having one router outlet flow. The `AppComponent` has the global router-outlet that all routed content uses. The root `AppComponent` router-outlet contains all children lazy loaded router outlets. Each lazy loaded module also has a router-outlet for its specific routed content. These router outlets live in wrapping layout components (e.g. the `AdminModule` has an `AdminLayoutComponent`). This makes it easy to add styling for an entire outlet, or set up content that should be visible regardless of route. The `FooterComponent` is invoked in the `AppComponent` router outlet, for example. The boilerplate is set up to use the layout components for the empty routes for each feature module (i.e. the `''` route for `AdminRoutingModule` has `AdminLayout` for its component). This pattern, plus setting up redirect routes so that hitting something like `''` in `AdminRoutingModule` redirects to `user-list` instead, makes for powerful and extendible routing.
+While Angular can juggle multiple router adjacent outlets, the boilerplate follows the pattern having one router outlet flow. The `AppComponent` has the global router outlet that all routed content uses. The root `AppComponent` router outlet contains all children lazy loaded router outlets. Each lazy loaded module also has a router outlet for its specific routed content. These router outlets live in wrapping layout components (e.g. the `AdminModule` has an `AdminLayoutComponent`). This makes it easy to add styling for an entire outlet, or set up content that should be visible regardless of route. The `FooterComponent` is invoked in the `AppComponent` router outlet, for example. The boilerplate is set up to use the layout components for the empty routes for each feature module (i.e. the `''` route for `AdminRoutingModule` has `AdminLayout` for its component). This pattern, plus setting up redirect routes so that hitting something like `''` in `AdminRoutingModule` redirects to `user-list` instead, makes for powerful and extendible routing.
 
 [Return to top](#top)
 
@@ -128,7 +128,7 @@ Guards shouldn't subscribe to observable streams. They should use operators with
 
 ### Resolvers
 
-Resolvers are the Angular router's way of pre-fetching data before navigating to a component. Pre-fetching data can be a useful strategy, especially for reusing a detail view component for different routes like `create` vs `update`. Post-fetching (getting the data after the component has been loaded) is still very common and valid, and is also used in the boilerplate. The router configuration fpr resolvers links the resolved data to a variable. Any component associated with the route can consume the data variable through `ActivatedRoute`.
+Resolvers are the Angular router's way of pre-fetching data before navigating to a component. Pre-fetching data can be a useful strategy, especially for reusing a detail view component for different routes like `create` vs `update`. Post-fetching (getting the data after the component has been loaded) is still very common and valid, and is also used in the boilerplate. The router configuration for resolvers links the resolved data to a variable. Any component associated with the route can consume the data variable through `ActivatedRoute`.
 
 Resolvers can also have side effects. If the call to fetch data fails, the boilerplate commonly sends the user a message through a notification.
 
@@ -162,9 +162,11 @@ A common pattern in the boilerplate for CRUD flow is to have list components and
 
 ### OnPush
 
-Angular's default change detection strategy is very eager and expensive. It is easy to use in simple use cases, but does not scale well and can cause performance problems in larger and more complicated applications. There is another change detection strategy, `OnPush`. Using this makes change detection much more manual. The component listens to fewer events. The boilerplate leverages `OnPush` for every component. This helps hugely with performance. However, `OnPush` change detection requires more planning than the default. Not setting up for `OnPush` can result in the application not knowing it should update. Generally, the best way to deal with this is to think about where behavior should happen. There is a tool, `ChangeDetectorRef`, that can trigger manually a change detection cycle. It's recommended to use it sparingly, because the best and most performant way to work with `OnPush` is to design data flow so that it automatically triggers tne `OnPush` change detection.
+Angular's default change detection strategy is very eager and expensive. It is easy to use in simple use cases, but does not scale well and can cause performance problems in larger and more complicated applications. There is another change detection strategy, `OnPush`. Using this makes change detection much more manual. The component listens to fewer events. The boilerplate leverages `OnPush` for every component. This helps hugely with performance. However, `OnPush` change detection requires more planning than the default. Not setting up for `OnPush` can result in the application not knowing it should update. Generally, the best way to deal with this is to think about where behavior should happen. There is a tool, `ChangeDetectorRef`, that can trigger manually a change detection cycle. It's recommended to use it sparingly, because the best and most performant way to work with `OnPush` is to design data flow so that it automatically triggers the `OnPush` change detection.
 
 Using `OnPush` well eliminates the dreaded and hard to understand `ExpressionChangedAfterItHasBeenCheckedError`, and greatly removes the need for `setTimeout()` or the expensive `ngOnChanges` (the boilerplate doesn't need to use either).
+
+[This](https://www.mokkapps.de/blog/the-last-guide-for-angular-change-detection-you-will-ever-need/) is a wonderful article that goes into great detail about `OnPush` change detection, with visuals and demos to show the performance benefits.
 
 The container/presenter pattern, explained below, helps with managing OnPush change detection.
 
@@ -180,7 +182,7 @@ One design consideration that comes up when using this pattern is how to not ove
 
 #### Container
 
-The container component is in charge of assigning values from their sources (getting values from a resolver or a service), sending values out (passing request payloads to setters), and triggering other UI interactions (navigating to new routes, opening modals, etc).The only HTML template a container should have is the selector reference to presenter component (its own or a generic shared component). It also doesn't need its own style sheets.
+The container component is in charge of assigning values from their sources (getting values from a resolver or a service), sending values out (passing request payloads to setters), and triggering other UI interactions (navigating to new routes, opening modals, etc).The only HTML template a container should have is the selector reference to the presenter component (its own or a generic shared component). It also doesn't need its own style sheets.
 
 Often in Angular the data source is an Observable. Containers should pass raw values to presenters (using the `async` pipe if possible). The async pipe can be set up in the input binding call:
 
@@ -208,7 +210,7 @@ Components are the primary place to consume data streams in Angular. The boilerp
   - Data that is retrieved purely to display is rendered with the `async` pipe. The `async` pipe manages the Observable automatically.
 - Manually subscribing
   - Sometimes the developer needs the value from an Observable stream within the code of the component, not just the template. In these cases, the stream can be manually subscribed to, assigning the value from the stream to a class property.
-  - These are two different strategies to consume RxJS data - don't mix them together. If a use case starts out where `async` will work, and then it changes to where manually subscribing is required, remove the `async` implementation.
+  - These are two different strategies to consume RxJS data - don't mix them together. If a use case starts out where `async` will work, and then it changes to where manually subscribing is required, remove the `async` implementation for that value.
 - Manually unsubscribing
   - Manually unsubscribing is unnecessary when using the `async` pipe, which is one of the reasons to use it.
   - It's also not necessary to manually unsubscribe from data that originally comes from `HttpClient` through an API, or data that comes in from `ActivatedRoute`.

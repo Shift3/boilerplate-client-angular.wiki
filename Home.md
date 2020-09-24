@@ -44,7 +44,7 @@ The order here is a guide, but each developer has their own process.
   - Set up container/presenter logic for the detail and list views.
     - [Container](https://github.com/Shift3/boilerplate-client-angular/wiki/Angular-Implementation#containerpresenter-pattern) - e.g. `TodoDetailSmartComponent`
       - The container component is in charge of assigning values from their sources (getting values from a resolver or a service), sending values out (passing request payloads to setters), and triggering other UI interactions (navigating to new routes, opening modals, etc).
-      - The only HTML template a container should have is the selector reference to presenter component (its own or a generic shared component).
+      - The only HTML template a container should have is the selector reference to the presenter component (its own or a generic shared component).
       - It also doesn't need its own style sheets.
     - [Presenter](https://github.com/Shift3/boilerplate-client-angular/wiki/Angular-Implementation#containerpresenter-pattern) - e.g. `TodoDetailPresentationComponent`
       - The HTML template lives in the presenter component.
@@ -55,7 +55,7 @@ The order here is a guide, but each developer has their own process.
     - [Detail View](https://github.com/Shift3/boilerplate-client-angular/wiki/Angular-Implementation#list-vs-detail-components)
       - Create a [dynamic form](https://github.com/Shift3/boilerplate-client-angular/wiki/Angular-Implementation#forms) that will work for both the `create` and `edit` views (conditionally render things if necessary).
     - [List View](https://github.com/Shift3/boilerplate-client-angular/wiki/Angular-Implementation#list-vs-detail-components)
-      - e
+      - Create a list view that retrieves the list and sends it to a table. One of the existing tables might work, or work with modifications. If not, it's possible to create a custom `TodoTableComponent`.
 - Set up the [module](https://github.com/Shift3/boilerplate-client-angular/wiki/Project-Structure#feature-modules) and [routing](https://github.com/Shift3/boilerplate-client-angular/wiki/Angular-Implementation#routing).
   - Create the `TodoRoutingModule`.
   - Set up the route(s) for the component. A detail view component might get multiple routes (e.g. `TodoDetailComponent` might be the component destination for `create-todo` and `edit-todo/:id`).

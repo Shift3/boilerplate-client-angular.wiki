@@ -8,7 +8,7 @@
 
 ### RxJS and Angular
 
-Angular is built on top of RxJS. It uses it for HTTP communication, routing communication, form communication, and more. RxJS is also really hard to learn with a long learning curve. The boilerplate serves as an example of good RxJS usage and avoids its many pitfalls. [Here](https://docs.google.com/presentation/d/1vothDZHzTdMA1mM6F2R2XMGWpgZqlUOcmNE74edf_1Y/) is a slide deck that explains RxJS in depth. [Here](https://github.com/Karvel/angular-observable-examples-app) is a sandbox Angular application to learn more about RxJS, and see both good and bad patterns in action.
+Angular is built on top of RxJS. It uses it for HTTP communication, routing communication, form communication, and more. RxJS can be really hard to learn with a long learning curve. The boilerplate serves as an example of good RxJS usage and avoids its many pitfalls. [Here](https://docs.google.com/presentation/d/1vothDZHzTdMA1mM6F2R2XMGWpgZqlUOcmNE74edf_1Y/) is a slide deck that explains RxJS in depth. [Here](https://github.com/Karvel/angular-observable-examples-app) is a sandbox Angular application to learn more about RxJS, and see both good and bad patterns in action.
 
 [Return to top](#top)
 
@@ -16,7 +16,7 @@ Angular is built on top of RxJS. It uses it for HTTP communication, routing comm
 
 Performance is very important to consider for the overall user experience, but in particular for IE11, the older Trident-based Edge, and old mobile devices.
 
-One very powerful tool to improve performance is to use `OnPush` change detection everywhere. It is explained in more detail [here]().
+One very powerful tool to improve performance is to use `OnPush` change detection everywhere. It is explained in more detail [here](https://github.com/Shift3/boilerplate-client-angular/wiki/Angular-Implementation#onpush).
 
 Another tool is to use `trackBy` with `*ngFor`, especially in instances where the list can update. This gives the iterator an index, so it can perform a shallow and much faster search. Without `trackBy`, it performs a deep object comparison. `trackBy` is explained more [here](https://blog.angular-university.io/angular-2-ngfor/).
 
@@ -30,7 +30,7 @@ Lazy loading can help with the initial project load, since the entire applicatio
 
 The boilerplate uses a number of different techniques to improve site accessibility. It uses semantic HTML elements to help explain the site structure like `main`, `nav`, and `footer`.
 
-It has only one `h1`, which is global. Pages should only have one `h1` element, and with Single Page Applications, it can be hard to predict if an element will be rendered more than once. The boilerplate sets a global `h1` element on the wrapping `h1` template. It renders the routed component's `title` property. The `h1` is hidden, although not to screen readers, because the design used to build the boilerplate did not have a good universal place to put a visible `h1` element. It could easily be made visible in a design that supports it. All other headers throughout the application are `h2` or below.
+It has only one `h1`, which is global. Pages should only have one `h1` element, and with Single Page Applications, it can be hard to predict if an element will be rendered more than once. The boilerplate sets a global `h1` element on the wrapping `AppComponent` template. It renders the routed component's `title` property. The `h1` is hidden, although not to screen readers, because the design used to build the boilerplate did not have a good universal place to put a visible `h1` element. It could easily be made visible in a design that supports it. All other headers throughout the application are `h2` or below.
 
 The boilerplate supports keyboard navigation with the navigation bar and with buttons. The navigation bar manages focus to improve the keyboard navigation experience. This logic is in the root `AppComponent` to help automatically support any routed content.
 
