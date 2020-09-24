@@ -7,6 +7,7 @@
     - [Angular Best Practices](#angular-best-practices)
     - [Performance](#performance)
     - [Unit Testing](#unit-testing)
+      - [Testing Tools](#testing-tools)
     - [Error Handling](#error-handling)
   - [RxJS](#rxjs)
     - [Getting Started](#getting-started)
@@ -78,11 +79,10 @@ Angular's template looping directive `*ngFor` has a lot of neat features, and on
 
 ### Unit Testing
 
-TODO: Curate this section.
-
-- [Angular University - Spies](https://angular-university.io/lesson/angular-testing-jasmine-spies)
 - [Angular University - Testing Course](https://angular-university.io/course/angular-testing-course)
 - [GitHub - angular-university/angular-testing-course: Angular Testing Course - A complete guide to Angular Unit Testing and E2E Testing](https://github.com/angular-university/angular-testing-course)
+- [Angular University - Spies](https://angular-university.io/lesson/angular-testing-jasmine-spies)
+- [The Complete Guide to Angular Testing and a Weird Trick for Faster Unit Tests (2019) – Christian Lüdemann](https://christianlydemann.com/complete-guide-to-angular-testing/)
 - [Unit Testing Overview • Angular](https://codecraft.tv/courses/angular/unit-testing/overview/)
 - [Testing with Mocks & Spies • Angular](https://codecraft.tv/courses/angular/unit-testing/mocks-and-spies/)
 - [Angular Testing: A Developer’s Introduction — SitePoint](https://www.sitepoint.com/angular-testing-introduction/)
@@ -90,7 +90,15 @@ TODO: Curate this section.
 - [Angular Unit Testing Code-Coverage Lies - ngconf - Medium](https://medium.com/ngconf/angular-unit-testing-code-coverage-lies-603c6c85f801)
 - [Unit Testing in Angular: Stubs vs Spies vs Mocks](https://www.amadousall.com/unit-testing-angular-stubs-vs-spies-vs-mocks/)
 - [Create a component harness for your tests with Angular CDK - Angular inDepth](https://indepth.dev/create-a-component-harness-for-your-tests-with-angular-cdk/)
-- [angular-component-testing - StackBlitz](https://stackblitz.com/edit/angular-component-testing?file=src%2Fcontent-projection%2Fplaceholder.component.spec.ts)
+- [Lars Gyrup Brink Nielsen - WebDev inDepth](https://indepth.dev/author/layzee/)
+- [angular - Can't seem to catch error when using Jasmine toThrowError - Stack Overflow](https://stackoverflow.com/questions/40727581/cant-seem-to-catch-error-when-using-jasmine-tothrowerror)
+- [Simplified example to demonstrate how to Mock a FileList for unit testing purposes. · GitHub](https://gist.github.com/amabes/88324d68690e0e7b8e313cd0cafaa219)
+- [jasmine - Testing file upload in Angular with HttpClient. Unable to get hold of HTTP POST body - Stack Overflow](https://stackoverflow.com/questions/54804034/testing-file-upload-in-angular-with-httpclient-unable-to-get-hold-of-http-post)
+
+#### Testing Tools
+
+- [GitHub - ike18t/ng-mocks: Angular 5+ component, directive, and pipe mocking library](https://github.com/ike18t/ng-mocks)
+- [Towards Better Testing In Angular. Part 1 — Mocking Child Components \| by Abdul Wahab Rafehi | Medium](https://medium.com/@abdul_74410/towards-better-testing-in-angular-part-1-mocking-child-components-b51e1fd571da)
 
 ### Error Handling
 
@@ -123,7 +131,6 @@ Angular documentation of Observables and RxJS. All examples are within Angular, 
 
 - [Handling Observables with NgIf and the Async Pipe](https://toddmotto.com/angular-ngif-async-pipe)
 - [The Ultimate Answer To The Very Common Angular Question: subscribe() vs | async Pipe](https://netbasal.com/why-its-important-to-unsubscribe-from-rxjs-subscription-a7a6455d6a02)
-- [Why It’s Important to Unsubscribe from RxJS Subscription](https://blog.angularindepth.com/angular-question-rxjs-subscribe-vs-async-pipe-in-component-templates-c956c8c0c794)
 
 ### Understanding Hot and Cold Observables
 
