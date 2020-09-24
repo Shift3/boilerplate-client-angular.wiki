@@ -1,18 +1,18 @@
 # Misc Boilerplate Documentation
 
 - [Misc Boilerplate Documentation](#misc-boilerplate-documentation)
-    - [RxJS and Angular](#rxjs-and-angular)
-    - [Performance in Angular](#performance-in-angular)
-    - [Accessibility in Angular](#accessibility-in-angular)
-    - [Testing Angular](#testing-angular)
+  - [RxJS and Angular](#rxjs-and-angular)
+  - [Performance in Angular](#performance-in-angular)
+  - [Accessibility in Angular](#accessibility-in-angular)
+  - [Testing Angular](#testing-angular)
 
-### RxJS and Angular
+## RxJS and Angular
 
 Angular is built on top of RxJS. It uses it for HTTP communication, routing communication, form communication, and more. RxJS can be really hard to learn with a long learning curve. The boilerplate serves as an example of good RxJS usage and avoids its many pitfalls. [Here](https://docs.google.com/presentation/d/1vothDZHzTdMA1mM6F2R2XMGWpgZqlUOcmNE74edf_1Y/) is a slide deck that explains RxJS in depth. [Here](https://github.com/Karvel/angular-observable-examples-app) is a sandbox Angular application to learn more about RxJS, and see both good and bad patterns in action.
 
 [Return to top](#top)
 
-### Performance in Angular
+## Performance in Angular
 
 Performance is very important to consider for the overall user experience, but in particular for IE11, the older Trident-based Edge, and old mobile devices.
 
@@ -26,7 +26,7 @@ Lazy loading can help with the initial project load, since the entire applicatio
 
 [Return to top](#top)
 
-### Accessibility in Angular
+## Accessibility in Angular
 
 The boilerplate uses a number of different techniques to improve site accessibility. It uses semantic HTML elements to help explain the site structure like `main`, `nav`, and `footer`.
 
@@ -40,7 +40,7 @@ The dynamic form helps set labels, ids, and names for form fields to improve acc
 
 [Return to top](#top)
 
-### Testing Angular
+## Testing Angular
 
 Writing unit tests is hard. It can be hard to budget the time for it, or initially see the benefit. It's even harder in Angular, where Dependency Injection requires spies and mocks to emulate. The boilerplate aims to have unit test coverage for business logic. The unit tests will also hopefully serve as a guide for how to write tests in Angular.
 

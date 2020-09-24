@@ -1,5 +1,26 @@
 # Resources
 
+- [Resources](#resources)
+  - [Angular Docs](#angular-docs)
+    - [General Documentation](#general-documentation)
+    - [Essential articles](#essential-articles)
+    - [Angular Best Practices](#angular-best-practices)
+    - [Performance](#performance)
+    - [Unit Testing](#unit-testing)
+    - [Error Handling](#error-handling)
+  - [RxJS](#rxjs)
+    - [Getting Started](#getting-started)
+    - [Understanding Higher Order Observable Operators](#understanding-higher-order-observable-operators)
+    - [Pitfalls](#pitfalls)
+    - [Subscriptions](#subscriptions)
+    - [Understanding Hot and Cold Observables](#understanding-hot-and-cold-observables)
+    - [RxJS Error Handling](#rxjs-error-handling)
+    - [Advanced RxJS](#advanced-rxjs)
+  - [TypeScript](#typescript)
+    - [Introduction](#introduction)
+    - [Advanced Types](#advanced-types)
+    - [Generics](#generics)
+
 ## Angular Docs
 
 ### General Documentation
@@ -84,7 +105,7 @@ The official guide for Observables. Easier to read than the API reference on the
 - [Angular - Observables](https://angular.io/guide/observables)
 Angular documentation of Observables and RxJS. All examples are within Angular, and the guide explains how Angular uses RxJS beyond http calls.
 - [RxJS Best Practices](https://blog.strongbrew.io/rxjs-best-practices-in-angular/)
-	
+
 ### Understanding Higher Order Observable Operators
 
 - [Comprehensive Guide to Higher-Order RxJs Mapping Operators: switchMap, mergeMap, concatMap (and exhaustMap)](https://blog.angular-university.io/rxjs-higher-order-mapping/)
@@ -94,10 +115,10 @@ Angular documentation of Observables and RxJS. All examples are within Angular, 
 ### Pitfalls
 
 - [3 Common Rxjs Pitfalls that you might find while building Angular Applications](https://blog.angular-university.io/angular-2-rxjs-common-pitfalls/)
-- [ RxJS Antipatterns](https://brianflove.com/2017-11-01/ngrx-anti-patterns/)
+- [RxJS Antipatterns](https://brianflove.com/2017-11-01/ngrx-anti-patterns/)
 - [Angular pitfall: Multiple HTTP requests with RxJS and observable$ | async](https://blog.novanet.no/angular-pitfall-multiple-http-requests-with-rxjs-and-observable-async/)
 - [3 Common Mistakes I see people use in Rx and the Observable Pattern](https://medium.com/@paynoattn/3-common-mistakes-i-see-people-use-in-rx-and-the-observable-pattern-ba55fee3d031)
-		
+
 ### Subscriptions
 
 - [Handling Observables with NgIf and the Async Pipe](https://toddmotto.com/angular-ngif-async-pipe)
@@ -112,9 +133,9 @@ Angular documentation of Observables and RxJS. All examples are within Angular, 
 - [Multicasting operators in RxJS](https://blog.strongbrew.io/multicasting-operators-in-rxjs/)
 - [Getting Started With RxJS – Part 3: Hot And Cold Observables](https://codingthesmartway.com/getting-started-with-rxjs-part-3-hot-and-cold-observables/)
 
-### Error Handling
+### RxJS Error Handling
 
-- [RxJs Error Handling: Complete Practical Guide](https://blog.angular-university.io/rxjs-error-handling/)	
+- [RxJs Error Handling: Complete Practical Guide](https://blog.angular-university.io/rxjs-error-handling/)
 
 ### Advanced RxJS
 
