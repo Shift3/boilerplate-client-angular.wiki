@@ -84,7 +84,7 @@ Like other kinds of state management, BehaviorSubjects do not persist through a 
 
 ### Other
 
-There are other miscellaneous services in the boilerplate which do not fit the above categories. Examples include `FormService`, which has methods to interact with forms, and `ModalService`, which handles creating modals. The other big services stored here are for error handling. Along with handling client-side and server-side errors, there is a `SentryService` that interacts with sending error logs to Sentry, the paid error logging service Shift3 uses. The error handling is set up so that the default behaviors of showing error messages in toast notifications and logging most errors in Sentry happen automatically.
+There are other miscellaneous services in the boilerplate which do not fit the above categories. Examples include `FormService`, which has methods to interact with forms, and `ModalService`, which handles creating modals. The other big services stored here are for error handling. Along with handling client-side and server-side errors, there is a `SentryErrorHandlerService` that interacts with sending error logs to Sentry, the paid error logging service Shift3 uses. The error handling is set up so that the default behaviors of showing error messages in toast notifications and logging most errors in Sentry happen automatically.
 
 [Return to top](#top)
 
