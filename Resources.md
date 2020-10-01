@@ -9,6 +9,7 @@
     - [Unit Testing](#unit-testing)
       - [Testing Tools](#testing-tools)
     - [Error Handling](#error-handling)
+    - [Security](#security)
   - [RxJS](#rxjs)
     - [Getting Started](#getting-started)
     - [Understanding Higher Order Observable Operators](#understanding-higher-order-observable-operators)
@@ -103,6 +104,13 @@ Angular's template looping directive `*ngFor` has a lot of neat features, and on
 ### Error Handling
 
 - [Expecting the Unexpected — Best practices for Error handling in Angular - Angular inDepth](https://indepth.dev/expecting-the-unexpected-best-practices-for-error-handling-in-angular/)
+
+### Security
+
+- [Angular.io Security](https://angular.io/guide/security)
+This is the official documentation on security in Angular, best practices, and how to avoid creating vulnerabilities.
+- [6 Angular Security Best Practices - Snyk](https://snyk.io/blog/angular-security-best-practices/)
+- [Angular Security Best Practices -  Ordina JWorks Tech Blog](https://ordina-jworks.github.io/angular/2018/03/30/angular-security-best-practices.html)
 
 ## RxJS
 
