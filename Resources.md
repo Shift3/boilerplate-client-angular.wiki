@@ -29,6 +29,8 @@
 
 - [Angular.io](https://angular.io/docs/ts/latest/)
 Includes good tutorials, detailed documentation, and API references along with interactive code snippets. This should be the default destination for Angular questions. Note: There are multiple versions of the "Tour of Heroes" tutorial demonstrating different concepts.
+- [Angular.io Resources](https://angular.io/resources)
+The official and hopefully maintained list of resources from the Angular team.
 - [John Papa style guide](https://angular.io/docs/ts/latest/guide/style-guide.html)
 The de facto style guide for Angular has been officially adopted by the Angular team and is now hosted on the official website. It is highly opinionated, but makes good cases for its suggestions. We follow most of it and do not disagree strongly with any of its suggestions.
 - [Netanel Basal](https://netbasal.com/)
@@ -118,7 +120,7 @@ This is the official documentation on security in Angular, best practices, and h
 
 - [Official documentation](http://reactivex.io/rxjs/manual/index.html)
 The official guide for Observables. Easier to read than the API reference on the same site.
-- [Angular - Observables](https://angular.io/guide/observables)
+- [Angular.io Observables](https://angular.io/guide/observables)
 Angular documentation of Observables and RxJS. All examples are within Angular, and the guide explains how Angular uses RxJS beyond http calls.
 - [RxJS Best Practices](https://blog.strongbrew.io/rxjs-best-practices-in-angular/)
 
