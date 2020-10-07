@@ -10,6 +10,7 @@ In GitHub, wikis are NOT part of project repositories. They have their own repos
   - [Angular Implementation](#angular-implementation)
   - [Misc Boilerplate Documentation](#misc-boilerplate-documentation)
   - [Resources](#resources)
+  - [Contributing](#contributing)
 
 ## Boilerplate Features
 
@@ -112,5 +113,11 @@ The order here is a guide, but each developer has their own process.
 ## Resources
 
 [Here](https://github.com/Shift3/boilerplate-client-angular/wiki/Resources) is a curated list of Angular resources.
+
+[Return to top](#top)
+
+## Contributing
+
+[Here](https://github.com/Shift3/boilerplate-client-angular/wiki/Contributing) are the guidelines for contributing to this boilerplate.
 
 [Return to top](#top)
