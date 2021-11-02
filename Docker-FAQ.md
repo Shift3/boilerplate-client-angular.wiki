@@ -39,8 +39,12 @@ docker-compose down -v
 This is a destructive command! This will not only stop all containers but also remove volumes. Data from Postgres and data from other services you might have in your containers will also be deleted. 
 
 ## Docker is taking up a lot of disk space
-Docker images are the usual culprit here, and should be cleaned up from time to time. The normal way, is to use the prune command. If you run docker image prune, it will then remove any “dangling” images that are not being used.
+Docker images are the usual culprit here, and should be cleaned up from time to time. The normal way, is to use the prune command. If you run 
+```
+docker image prune
+```
+it will then remove any “dangling” images that are not being used.
 
-### Additional resources
+## Additional resources
 [docker-compose cli](https://docs.docker.com/compose/reference/) documentation.
 If you continue to have issues, feel free to reach out via the [bwtc-technical-discussions](https://bitwiseindustries.slack.com/archives/CN462BE5D) slack channel.
